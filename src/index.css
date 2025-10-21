@@ -8,6 +8,36 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #FF6B4A;
+  --color-primary-content: #FFFFFF;
+  --color-secondary: #3B3B98;
+  --color-secondary-content: #FFFFFF;
+  --color-accent: #F9D976;
+  
+  --color-accent-content: #2C2C2C;
+  --color-base-100: #FAFAF8;
+  --color-base-200: #FFF6EB;
+  --color-base-300: #F3EDE5;
+  --color-base-content: #2C2C2C;
+  --color-neutral: #2C2C2C;
+  
+  --color-neutral-content: #FAFAF8;
+  --color-success: #48C9B0;
+  --color-success-content: #FFFFFF;
+  --color-warning: #F9D976;
+  --color-warning-content: #2C2C2C;
+  --color-error: #E74C3C;
+  --color-error-content: #FFFFFF;
+  --color-info: #3B82F6;
+  --color-info-content: #FFFFFF;
+  
+
+ 
+}
+
 
 
 .inter-font {
