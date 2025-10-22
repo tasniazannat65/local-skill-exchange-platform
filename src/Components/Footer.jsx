@@ -8,7 +8,7 @@ const Footer = () => {
     return (
          <footer className='bg-[#030337] inter-font'>
              <Container>
-           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 py-6 md:py-14 lg:py-16 gap-y-10 lg:gap-y-0'>
+           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 py-8 md:py-10 lg:py-12 gap-y-10 lg:gap-y-0'>
              
                 <div className='w-[320px] h-[180px] space-y-3'>
                     <h3 className='font-bold text-2xl text-white'>SKILLHIVE</h3>

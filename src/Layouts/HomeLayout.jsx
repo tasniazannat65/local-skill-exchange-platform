@@ -2,6 +2,9 @@ import React from 'react';
 import Navbar from '../Components/Navbar';
 import Footer from '../Components/Footer';
 import { Outlet } from 'react-router';
+import HeroSlider from '../Components/HeroSlider';
+
+import PopularSkills from '../Components/PopularSkills';
 
 const HomeLayout = () => {
     return (
@@ -10,9 +13,18 @@ const HomeLayout = () => {
                 <nav>
                     <Navbar/>
                 </nav>
+                <section>
+                    <HeroSlider/>
+                </section>
+                
             </header>
-            <main className='min-h-screen'>
+            
+            <main className='min-h-screen bg-[#f9d97661]'>
                 <Outlet/>
+                <section>
+                  <PopularSkills/>
+                    
+                </section>
 
             </main>
             <footer>

@@ -1,8 +1,7 @@
 /* Google Font Inter */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-/* Google Font Nunito */
-@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
 
 
 @import "tailwindcss";
@@ -24,7 +23,7 @@
   --color-base-content: #2C2C2C;
   --color-neutral: #2C2C2C;
   
-  --color-neutral-content: #FAFAF8;
+  
   --color-success: #48C9B0;
   --color-success-content: #FFFFFF;
   --color-warning: #F9D976;
@@ -40,12 +39,9 @@
 
 
 
-.inter-font {
+* {
   font-family: "Inter", sans-serif;
  
 }
 
-.nunito-font {
-  font-family: "Nunito", sans-serif;
- 
-}
+

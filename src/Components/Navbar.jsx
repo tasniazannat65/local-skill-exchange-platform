@@ -6,7 +6,7 @@ import Container from './Container';
 
 const Navbar = () => {
     return (
-       <div className="navbar bg-base-100 inter-font">
+       <div className="navbar bg-base-100 py-2 md:py-4 lg:py-6">
  <Container>
      <div className="navbar-start">
     <div className="dropdown">
@@ -21,7 +21,7 @@ const Navbar = () => {
        
       </ul>
     </div>
-    <a className=" text-[22px] font-semibold bg-linear-to-r from-primary to-accent bg-clip-text text-transparent">SKILLHIVE</a>
+    <a className=" text-[22px] font-bold bg-linear-to-r from-primary to-accent bg-clip-text text-transparent">SKILLHIVE</a>
   </div>
   <div className='navbar-end space-x-5'>
     <div className="hidden md:flex lg:flex">

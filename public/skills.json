@@ -1,0 +1,110 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners.",
+    "image": "https://i.ibb.co.com/gbZMWhW5/1.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational English sessions for non-native speakers.",
+    "image": "https://i.ibb.co.com/mCfJwPGv/2.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Intro to Web Development",
+    "providerName": "Rahim Uddin",
+    "providerEmail": "rahim@skillswap.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Learn HTML, CSS, and basic JavaScript for building simple websites.",
+    "image": "https://i.ibb.co.com/prQxjvfD/3.jpg",
+    "category": "Technology"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Yoga for Beginners",
+    "providerName": "Maya Sen",
+    "providerEmail": "maya@skillswap.com",
+    "price": 15,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Relaxing yoga sessions focused on flexibility and breathing.",
+    "image": "https://i.ibb.co.com/5X2yHB3Y/4.jpg",
+    "category": "Health & Fitness"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Basic Photography",
+    "providerName": "Tom Richardson",
+    "providerEmail": "tom@skillswap.com",
+    "price": 18,
+    "rating": 4.5,
+    "slotsAvailable": 2,
+    "description": "Learn camera settings, lighting, and composition for great photos.",
+    "image": "https://i.ibb.co.com/MxP4Zn1k/5.jpg",
+    "category": "Photography"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Creative Writing Workshop",
+    "providerName": "Lamia Ahmed",
+    "providerEmail": "lamia@skillswap.com",
+    "price": 12,
+    "rating": 4.8,
+    "slotsAvailable": 5,
+    "description": "Improve storytelling and writing style with guided exercises.",
+    "image": "https://i.ibb.co.com/gFzmC3CQ/6.jpg",
+    "category": "Writing"
+  },
+  {
+    "skillId": 7,
+    "skillName": "Graphic Design Basics",
+    "providerName": "David Lee",
+    "providerEmail": "david@skillswap.com",
+    "price": 22,
+    "rating": 4.9,
+    "slotsAvailable": 3,
+    "description": "Introduction to Canva and Adobe tools for modern graphic design.",
+    "image": "https://i.ibb.co.com/Wv9010gZ/7.png",
+    "category": "Design"
+  },
+  {
+    "skillId": 8,
+    "skillName": "Cooking Bangladeshi Cuisine",
+    "providerName": "Shila Karim",
+    "providerEmail": "shila@skillswap.com",
+    "price": 14,
+    "rating": 4.6,
+    "slotsAvailable": 4,
+    "description": "Learn to cook authentic Bangladeshi dishes with home-style recipes.",
+    "image": "https://i.ibb.co.com/mCsBFxP9/8.webp",
+    "category": "Cooking"
+  },
+  {
+    "skillId": 9,
+    "skillName": "Basic Digital Marketing",
+    "providerName": "Nadim Chowdhury",
+    "providerEmail": "nadim@skillswap.com",
+    "price": 20,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Understand SEO, social media strategy, and content marketing fundamentals.",
+    "image": "https://i.ibb.co.com/27mt3197/9-1.jpg",
+    "category": "Marketing"
+  }
+]
