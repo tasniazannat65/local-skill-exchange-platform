@@ -7,7 +7,7 @@
     "price": 20,
     "rating": 4.8,
     "slotsAvailable": 3,
-    "description": "Acoustic guitar classes for complete beginners.",
+    "description": "Start your musical journey with step-by-step acoustic guitar lessons designed for complete beginners. Learn chords, rhythm, and easy songs to build your confidence and style.",
     "image": "https://i.ibb.co.com/gbZMWhW5/1.jpg",
     "category": "Music"
   },
@@ -19,7 +19,7 @@
     "price": 10,
     "rating": 4.6,
     "slotsAvailable": 5,
-    "description": "Conversational English sessions for non-native speakers.",
+    "description": "Enhance your English fluency through interactive conversations, pronunciation practice, and real-life speaking sessions. Perfect for students and professionals aiming to sound more natural.",
     "image": "https://i.ibb.co.com/mCfJwPGv/2.jpg",
     "category": "Language"
   },
@@ -31,7 +31,7 @@
     "price": 25,
     "rating": 4.9,
     "slotsAvailable": 4,
-    "description": "Learn HTML, CSS, and basic JavaScript for building simple websites.",
+    "description": "Dive into the world of coding! Learn the building blocks of modern web development using HTML, CSS, and JavaScript — and create your very first responsive website from scratch.",
     "image": "https://i.ibb.co.com/prQxjvfD/3.jpg",
     "category": "Technology"
   },
@@ -43,7 +43,7 @@
     "price": 15,
     "rating": 4.7,
     "slotsAvailable": 6,
-    "description": "Relaxing yoga sessions focused on flexibility and breathing.",
+    "description": "Discover inner peace and flexibility through beginner-friendly yoga postures, breathing techniques, and guided meditation. Ideal for stress relief and a healthy lifestyle.",
     "image": "https://i.ibb.co.com/5X2yHB3Y/4.jpg",
     "category": "Health & Fitness"
   },
@@ -55,7 +55,7 @@
     "price": 18,
     "rating": 4.5,
     "slotsAvailable": 2,
-    "description": "Learn camera settings, lighting, and composition for great photos.",
+    "description": "Capture stunning photos by mastering camera settings, lighting, and composition techniques. Learn to see the world creatively through your lens, even with a smartphone.",
     "image": "https://i.ibb.co.com/MxP4Zn1k/5.jpg",
     "category": "Photography"
   },
@@ -67,7 +67,7 @@
     "price": 12,
     "rating": 4.8,
     "slotsAvailable": 5,
-    "description": "Improve storytelling and writing style with guided exercises.",
+    "description": "Unlock your imagination and craft compelling stories with guided writing exercises, feedback sessions, and storytelling techniques from experienced mentors.",
     "image": "https://i.ibb.co.com/gFzmC3CQ/6.jpg",
     "category": "Writing"
   },
@@ -79,7 +79,7 @@
     "price": 22,
     "rating": 4.9,
     "slotsAvailable": 3,
-    "description": "Introduction to Canva and Adobe tools for modern graphic design.",
+    "description": "Learn the fundamentals of modern design using Canva and Adobe tools. Understand color theory, typography, and layout to create eye-catching visuals with confidence.",
     "image": "https://i.ibb.co.com/Wv9010gZ/7.png",
     "category": "Design"
   },
@@ -91,7 +91,7 @@
     "price": 14,
     "rating": 4.6,
     "slotsAvailable": 4,
-    "description": "Learn to cook authentic Bangladeshi dishes with home-style recipes.",
+    "description": "Experience the authentic taste of Bangladesh! Learn to prepare traditional dishes with step-by-step guidance and home-style techniques that bring flavor and culture to your kitchen.",
     "image": "https://i.ibb.co.com/mCsBFxP9/8.webp",
     "category": "Cooking"
   },
@@ -103,7 +103,7 @@
     "price": 20,
     "rating": 4.7,
     "slotsAvailable": 5,
-    "description": "Understand SEO, social media strategy, and content marketing fundamentals.",
+    "description": "Get introduced to SEO, social media marketing, and content strategy. Build a solid foundation to promote brands online and understand the secrets of digital growth.",
     "image": "https://i.ibb.co.com/27mt3197/9-1.jpg",
     "category": "Marketing"
   },
@@ -115,7 +115,7 @@
     "price": 16,
     "rating": 4.8,
     "slotsAvailable": 4,
-    "description": "Edit videos using Adobe Premiere Pro and CapCut like a pro.",
+    "description": "Turn raw clips into professional videos! Learn to cut, merge, and enhance videos using Adobe Premiere Pro and CapCut — ideal for YouTube creators and content editors.",
     "image": "https://i.ibb.co.com/bLJjC4Z/video-editing.jpg",
     "category": "Media"
   },
@@ -127,7 +127,7 @@
     "price": 28,
     "rating": 4.9,
     "slotsAvailable": 3,
-    "description": "Learn to build Android and iOS apps using React Native.",
+    "description": "Learn to design and build fully functional Android and iOS apps using React Native. Get hands-on experience in UI design, navigation, and API integration.",
     "image": "https://i.ibb.co.com/Zc3hvJw/mobile-app.jpg",
     "category": "Technology"
   },
@@ -139,7 +139,7 @@
     "price": 15,
     "rating": 4.9,
     "slotsAvailable": 6,
-    "description": "Learn to manage money, budget, and save smartly for the future.",
+    "description": "Take control of your finances! Learn budgeting, saving, and smart investment techniques to secure your future and achieve financial independence with confidence.",
     "image": "https://i.ibb.co.com/fdM9Z7y/finance.jpg",
     "category": "Finance"
   }

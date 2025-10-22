@@ -19,8 +19,10 @@ const HomeLayout = () => {
                 
             </header>
             
-            <main className='min-h-screen bg-[#f9d97661]'>
-                <Outlet/>
+            <main className='min-h-screen  bg-[#f9d97661]'>
+               <section>
+                 <Outlet/>
+               </section>
                 <section>
                   <PopularSkills/>
                     

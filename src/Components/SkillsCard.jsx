@@ -1,5 +1,6 @@
 import React from 'react';
 import { FaStar, FaStarHalfAlt } from 'react-icons/fa';
+import { Link } from 'react-router';
 
 const SkillsCard = ({skill}) => {
    
@@ -29,7 +30,10 @@ const SkillsCard = ({skill}) => {
                     </div>
                     <span className='text-gray-600 text-lg font-semibold'>${skill.price}</span>
                 </div>
-                <button className='btn  btn-primary text-secondary-content py-2 rounded-lg hover:btn-accent hover:scale-105  transition-transform duration-200'>View Details</button>
+              
+                <Link to={`/skills-details/${skill.skillId}`} className='btn  btn-primary text-secondary-content py-2 rounded-lg hover:btn-accent hover:scale-105  transition-transform duration-200'>View Details</Link>
+                
+                
 
             </div>
             
