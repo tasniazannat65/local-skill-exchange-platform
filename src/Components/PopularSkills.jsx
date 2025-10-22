@@ -1,6 +1,9 @@
 import React, { Suspense } from 'react';
 import Skills from '../Pages/Skills';
 import Container from './Container';
+import { FaArrowRight } from 'react-icons/fa';
+import { Link } from 'react-router';
+
 
 const PopularSkills = () => {
     return (
@@ -11,6 +14,10 @@ const PopularSkills = () => {
             <Suspense fallback={'loading....'}>
                 <Skills/>
             </Suspense>
+              <div className='text-center pb-10'>
+                    <Link to='/skills' className='btn rounded-full text-lg bg-base-100 border-2 text-primary font-medium py-3 px-6  border-primary'>View All Skills <FaArrowRight /></Link>
+
+        </div>
           </Container>
         </div>
     );

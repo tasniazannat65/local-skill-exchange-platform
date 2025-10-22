@@ -5,6 +5,7 @@ import MyProfile from "../Pages/MyProfile";
 import AuthLayout from "../Layouts/AuthLayout";
 import SignUp from "../Pages/SignUp";
 import Login from "../Pages/Login";
+import AllSkills from "../Pages/AllSkills";
 
 export const router = createBrowserRouter([
     { 
@@ -31,6 +32,13 @@ export const router = createBrowserRouter([
         ]
 
     },
+    {
+        path: '/skills',
+        Component: AllSkills,
+        loader: ()=>fetch('/skills.json').then(res=>res.json())
+
+    },
+
     {
         path: '/auth',
         Component: AuthLayout,

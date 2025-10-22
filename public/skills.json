@@ -106,5 +106,41 @@
     "description": "Understand SEO, social media strategy, and content marketing fundamentals.",
     "image": "https://i.ibb.co.com/27mt3197/9-1.jpg",
     "category": "Marketing"
+  },
+  {
+    "skillId": 10,
+    "skillName": "Basic Video Editing",
+    "providerName": "Samiul Rahman",
+    "providerEmail": "samiul@skillswap.com",
+    "price": 16,
+    "rating": 4.8,
+    "slotsAvailable": 4,
+    "description": "Edit videos using Adobe Premiere Pro and CapCut like a pro.",
+    "image": "https://i.ibb.co.com/bLJjC4Z/video-editing.jpg",
+    "category": "Media"
+  },
+  {
+    "skillId": 11,
+    "skillName": "Mobile App Development",
+    "providerName": "Tania Akter",
+    "providerEmail": "tania@skillswap.com",
+    "price": 28,
+    "rating": 4.9,
+    "slotsAvailable": 3,
+    "description": "Learn to build Android and iOS apps using React Native.",
+    "image": "https://i.ibb.co.com/Zc3hvJw/mobile-app.jpg",
+    "category": "Technology"
+  },
+  {
+    "skillId": 12,
+    "skillName": "Personal Finance Basics",
+    "providerName": "Imran Hossain",
+    "providerEmail": "imran@skillswap.com",
+    "price": 15,
+    "rating": 4.9,
+    "slotsAvailable": 6,
+    "description": "Learn to manage money, budget, and save smartly for the future.",
+    "image": "https://i.ibb.co.com/fdM9Z7y/finance.jpg",
+    "category": "Finance"
   }
 ]
