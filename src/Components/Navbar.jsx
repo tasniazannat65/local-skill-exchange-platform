@@ -1,8 +1,9 @@
 import React from 'react';
 
 import MyLink from './MyLink';
-import { Link, NavLink } from 'react-router';
+import { Link, Links, NavLink } from 'react-router';
 import Container from './Container';
+import logo from '../assets/logo1.png'
 
 const Navbar = () => {
     return (
@@ -21,7 +22,11 @@ const Navbar = () => {
        
       </ul>
     </div>
-    <a className=" text-[22px] font-bold bg-linear-to-r from-primary to-accent bg-clip-text text-transparent">SKILLHIVE</a>
+    <Link to='/' className='flex gap-2 items-center'>
+      <img src={logo} alt="logo" className='w-6 h-6 lg:w-8 lg:h-8' />
+      <span className="text-xl lg:text-[22px] font-bold bg-linear-to-r from-primary to-[#E0C36A] bg-clip-text text-transparent">SKILLHIVE</span>
+
+    </Link>
   </div>
   <div className='navbar-end space-x-5'>
     <div className="hidden md:flex lg:flex">
