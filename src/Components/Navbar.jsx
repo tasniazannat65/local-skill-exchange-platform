@@ -23,7 +23,7 @@ const Navbar = () => {
       </ul>
     </div>
     <Link to='/' className='flex gap-2 items-center'>
-      <img src={logo} alt="logo" className='w-6 h-6 lg:w-8 lg:h-8' />
+      <img src={logo} alt="logo" className='w-6 h-6 lg:w-10 lg:h-10' />
       <span className="text-xl lg:text-[22px] font-bold bg-linear-to-r from-primary to-[#E0C36A] bg-clip-text text-transparent">SKILLHIVE</span>
 
     </Link>
