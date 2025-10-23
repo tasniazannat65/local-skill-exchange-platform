@@ -1,12 +1,16 @@
-import React, { useContext, useState } from 'react';
-import { Link } from 'react-router';
+import React, { useContext,  useState } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/AuthContext';
 import { toast } from 'react-toastify';
 import { FaEye, FaEyeSlash } from 'react-icons/fa';
 
 const Login = () => {
-    const {setUser,signInUser, signInWithGoogle} = useContext(AuthContext);
+    const {setUser,signInUser, signInWithGoogle, setLoading, emailRef} = useContext(AuthContext);
     const [show, setShow] = useState(false);
+    const location = useLocation();
+    const navigate = useNavigate();
+    
+    
 
     const handleLogin = (e)=>{
         e.preventDefault();
@@ -17,23 +21,41 @@ const Login = () => {
         signInUser(email, password)
         .then(result=>{
             setUser(result.user);
-            toast.success('Login Successful!Ready to explore new skills on SkillHive ✨')
+            setLoading(false);
             e.target.reset();
+            toast.success('Login Successful! Ready to explore new skills on SkillHive ✨')
+            navigate(`${location.state ? location.state : '/'}`)
+            
         })
         .catch(error=>{
-            toast.error(error.message);
+            
+             if(error.code === 'auth/invalid-credential'){
+                toast.error('Invalid credentials. Please try again.');
+                return;
+
+            }
+            
         })
     }
 
     const handleGoogleSignIn = ()=>{
         signInWithGoogle()
         .then(result=>{
-            setUser(result.user)
+            setUser(result.user);
+            setLoading(false);
             toast.success('Logged in with Google successfully!')
+            navigate(`${location.state ? location.state : '/'}`)
+
         })
         .catch(error=>{
+           
             toast.error(error.message)
         })
+    }
+    const handlePassword = (e)=>{
+      e.preventDefault()
+      const email = emailRef.current?.value || '';
+      navigate('/forget-password',{state:{email}})
     }
     return (
               <div className="hero bg-gradient-to-tl from-orange-300 via-accent to-primary min-h-screen">
@@ -49,14 +71,14 @@ const Login = () => {
        <form onSubmit={handleLogin}>
          <fieldset className="fieldset">
           <label className="label text-gray-800 font-medium text-lg">Email</label>
-          <input type="email" name='email' className="input text-gray-500 w-full" placeholder="example@gmail.com" />
+          <input type="email" name='email' ref={emailRef} className="input text-gray-500 w-full" placeholder="example@gmail.com" required/>
          <div className='relative'>
                       <label className="label text-gray-800 font-medium text-lg">Password</label>
          
-                   <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" />
+                   <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" required />
                    <span onClick={()=>setShow(!show)} className='absolute right-2 top-10 z-50 cursor-pointer'>{show? <FaEye size={18}/> : <FaEyeSlash size={18}/>}</span>
                   </div>
-          <div><a className="link link-hover text-gray-800 font-medium text-lg">Forgot password?</a></div>
+          <div onClick={handlePassword}><a className="link link-hover text-gray-800 font-medium text-lg">Forgot password?</a></div>
           <button className="btn bg-gradient-to-r from-primary to-accent hover:from-orange-600 hover:to-yellow-500 text-white font-semibold text-lg mt-4 hover:scale-105 transition-transform duration-200">Login</button>
           {/* Google */}
 <button onClick={handleGoogleSignIn} className="btn bg-white text-black border-[#e5e5e5] hover:scale-105 transition-transform duration-200">

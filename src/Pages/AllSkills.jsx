@@ -6,8 +6,10 @@ import SkillsCard from '../Components/SkillsCard';
 import Container from '../Components/Container';
 import { FaArrowLeft } from 'react-icons/fa';
 
+
 const AllSkills = () => {
     const skillsData = useLoaderData()
+   
     return (
         <div className='bg-[#f9d97661]'>
             <header>

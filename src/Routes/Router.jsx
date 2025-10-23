@@ -7,21 +7,24 @@ import SignUp from "../Pages/SignUp";
 import Login from "../Pages/Login";
 import AllSkills from "../Pages/AllSkills";
 import SkillDetails from "../Pages/SkillDetails";
+import PrivateRoute from "./PrivateRoute";
+import PageError from "../ErrorHandling/PageError";
+import LoadingSpinner from "../Components/LoadingSpinner";
+import ForgetPassword from "../Pages/ForgetPassword";
+import ProfileLayout from "../Layouts/ProfileLayout";
+import UpdateProfile from "../Pages/UpdateProfile";
 
 export const router = createBrowserRouter([
     { 
         path: '/',
         Component: HomeLayout,
+        errorElement: <PageError/>,
         children: [
             {
                 index: true,
                 Component: Home
             },
-            {
-                path: '/profile',
-                Component: MyProfile
-
-            },
+          
             
         ]
 
@@ -29,19 +32,26 @@ export const router = createBrowserRouter([
     {
         path: '/skills',
         Component: AllSkills,
-        loader: ()=>fetch('/skills.json').then(res=>res.json())
+        errorElement: <PageError/>,
+        loader: ()=>fetch('/skills.json').then(res=>res.json()),
+        hydrateFallbackElement: <LoadingSpinner/>
 
     },
     {
         path: '/skills-details/:id',
-        element: <SkillDetails/>,
-        loader: ()=> fetch('/skills.json').then(res=>res.json())
+        element: <PrivateRoute>
+            <SkillDetails/>
+        </PrivateRoute>,
+         errorElement: <PageError/>,
+        loader: ()=> fetch('/skills.json').then(res=>res.json()),
+        hydrateFallbackElement: <LoadingSpinner/>
     },
     
 
     {
         path: '/auth',
         Component: AuthLayout,
+         errorElement: <PageError/>,
         children: [
             {
                 path: '/auth/signup',
@@ -55,6 +65,25 @@ export const router = createBrowserRouter([
 
     },
     {
+       path: '/forget-password',
+       Component: ForgetPassword
+    },
+      {
+                path: '/profileLayout',
+                Component: ProfileLayout,
+                children: [
+                    {
+                        path: '/profileLayout/profile',
+                        Component: MyProfile
+                       
+                    },
+                           {
+                        path:'/profileLayout/profile-update',
+                        Component: UpdateProfile
+                    }
+                   
 
-    }
+                ]
+
+            },
 ])

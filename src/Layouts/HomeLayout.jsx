@@ -1,12 +1,14 @@
 import React from 'react';
 import Navbar from '../Components/Navbar';
 import Footer from '../Components/Footer';
-import { Outlet } from 'react-router';
+import { Outlet, useNavigation } from 'react-router';
 import HeroSlider from '../Components/HeroSlider';
 
 import PopularSkills from '../Components/PopularSkills';
+import LoadingSpinner from '../Components/LoadingSpinner';
 
 const HomeLayout = () => {
+    const {state} = useNavigation();
     return (
         <div>
             <header>
@@ -15,13 +17,16 @@ const HomeLayout = () => {
                 </nav>
                 <section>
                     <HeroSlider/>
+                    
                 </section>
                 
             </header>
             
             <main className='min-h-screen  bg-[#f9d97661]'>
                <section>
-                 <Outlet/>
+                {
+                    state === 'loading' ? <LoadingSpinner/> : <Outlet/>
+                }
                </section>
                 <section>
                   <PopularSkills/>
