@@ -4,11 +4,19 @@ import './index.css'
 import 'animate.css';
 import { RouterProvider } from 'react-router'
 import { router } from './Routes/Router'
+import AuthProvider from './Provider/AuthProvider';
+import { ToastContainer } from 'react-toastify';
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router}></RouterProvider>
+    <AuthProvider>
+          <RouterProvider router={router}></RouterProvider>
+          <ToastContainer
+          theme='colored'
+          />
+
+    </AuthProvider>
   
   </StrictMode>,
 )

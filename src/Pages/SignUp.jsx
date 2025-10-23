@@ -1,7 +1,39 @@
-import React from 'react';
+import React, { useContext } from 'react';
 import { Link } from 'react-router';
+import { AuthContext } from '../Provider/AuthContext';
+import { toast } from 'react-toastify';
+
 
 const SignUp = () => {
+    const {setUser, createUser} = useContext(AuthContext);
+    
+
+    const handleRegister = (e)=>{
+        e.preventDefault();
+        const name = e.target.name.value;
+        const photo = e.target.photo.value;
+        const email = e.target.email.value;
+        const password = e.target.password.value;
+        console.log(name, photo, email, password)
+        // password validation
+        const regex = /^(?=.*[a-z])(?=.*[A-Z]).{6,}$/;
+        if(!regex.test(password)){
+            toast.error(`Must have an Uppercase letter in the password,
+                        Must have a Lowercase letter in the password, 
+                        Length must be at least 6 character 
+                 `);
+                 return;
+        }
+        createUser(email, password)
+        .then(result=>{
+            setUser(result.user)
+            toast.success('Account created successfully! Let’s start your learning journey 🚀')
+            
+        })
+        .catch(error=>{
+            toast.error(error.message)
+        })
+    }
     return (
        <div className="hero bg-gradient-to-r from-primary via-accent to-primary min-h-screen py-7 lg:py-0">
   <div className="hero-content flex-col lg:flex-row gap-5">
@@ -14,16 +46,16 @@ const SignUp = () => {
     <div className="card bg-base-200  w-full max-w-sm shrink-0 shadow-lg hover:shadow-2xl">
       <div className="card-body">
         <h2 className='font-bold text-lg md:text-xl lg:text-2xl text-center text-primary '>Register Now</h2>
-       <form>
+       <form onSubmit={handleRegister}>
          <fieldset className="fieldset">
           <label className="label text-gray-800 font-medium text-lg">Name</label>
-          <input type="text" name='name' className="input text-gray-400 w-full" placeholder="Enter Your Name" />
+          <input type="text" name='name' className="input text-gray-500 w-full" placeholder="Enter Your Name" />
           <label className="label text-gray-800 font-medium text-lg">Photo URL</label>
-          <input type="text" name='photo' className="input text-gray-400 w-full" placeholder="Photo URL" />
+          <input type="text" name='photo' className="input text-gray-500 w-full" placeholder="Photo URL" />
           <label className="label text-gray-800 font-medium text-lg">Email</label>
-          <input type="email" name='email' className="input text-gray-400 w-full" placeholder="example@gmail.com" />
+          <input type="email" name='email' className="input text-gray-500 w-full" placeholder="example@gmail.com" />
           <label className="label text-gray-800 font-medium text-lg">Password</label>
-          <input type="password" name='password' className="input text-gray-400 w-full" placeholder="*******" />
+          <input type="password" name='password' className="input text-gray-500 w-full" placeholder="*******" />
         
           <button className="btn bg-gradient-to-r from-primary to-accent  hover:from-orange-600 hover:to-yellow-500 text-white font-semibold text-lg mt-4 hover:scale-105 transition-transform duration-200">Register</button>
         </fieldset>

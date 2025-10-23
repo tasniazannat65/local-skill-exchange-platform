@@ -16,9 +16,9 @@ const Login = () => {
        <form>
          <fieldset className="fieldset">
           <label className="label text-gray-800 font-medium text-lg">Email</label>
-          <input type="email" name='email' className="input text-gray-400 w-full" placeholder="example@gmail.com" />
+          <input type="email" name='email' className="input text-gray-500 w-full" placeholder="example@gmail.com" />
           <label className="label text-gray-800 font-medium text-lg">Password</label>
-          <input type="password" name='password' className="input text-gray-400 w-full" placeholder="*******" />
+          <input type="password" name='password' className="input text-gray-500 w-full" placeholder="*******" />
           <div><a className="link link-hover text-gray-800 font-medium text-lg">Forgot password?</a></div>
           <button className="btn bg-gradient-to-r from-primary to-accent hover:from-orange-600 hover:to-yellow-500 text-white font-semibold text-lg mt-4 hover:scale-105 transition-transform duration-200">Login</button>
         </fieldset>
