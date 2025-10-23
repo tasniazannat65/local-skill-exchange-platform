@@ -22,14 +22,7 @@ export const router = createBrowserRouter([
                 Component: MyProfile
 
             },
-            {
-                path: '/signup',
-                Component: SignUp
-            },
-            {
-                path: '/login',
-                Component: Login
-            }
+            
         ]
 
     },
@@ -50,7 +43,14 @@ export const router = createBrowserRouter([
         path: '/auth',
         Component: AuthLayout,
         children: [
-            
+            {
+                path: '/auth/signup',
+                Component: SignUp
+            },
+            {
+                path: '/auth/login',
+                Component: Login
+            }
         ]
 
     },

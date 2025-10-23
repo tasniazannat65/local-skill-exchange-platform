@@ -41,8 +41,8 @@ const Navbar = () => {
     </ul>
   </div>
   <div className=" space-x-5">
-    <Link to={'/login'}><button className='btn border-2 text-primary font-semibold text-lg rounded-md border-secondary bg-base-100'>Login</button></Link>
-    <Link to={'/signup'}><button className='btn btn-primary text-primary-content font-semibold text-lg rounded-md'>Sign Up</button></Link>
+    <Link to={'/auth/login'}><button className='btn border-2 text-primary font-semibold text-lg rounded-md border-secondary bg-base-100'>Login</button></Link>
+    <Link to={'/auth/signup'}><button className='btn btn-primary text-primary-content font-semibold text-lg rounded-md'>Sign Up</button></Link>
   </div>
   </div>
  </Container>
