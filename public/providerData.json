@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "providerName": "Alex Martin",
+    "skillName": "Beginner Guitar Lessons",
+    "rating": 4.8,
+    "category": "Music",
+    "image": "https://i.ibb.co.com/gbZMWhW5/1.jpg",
+    "description": "Professional guitarist helping beginners master chords, rhythm, and songs with confidence."
+  },
+  {
+    "id": 2,
+    "providerName": "Sara Hossain",
+    "skillName": "Spoken English Practice",
+    "rating": 4.6,
+    "category": "Language",
+    "image": "https://i.ibb.co.com/mCfJwPGv/2.jpg",
+    "description": "Fluent English coach guiding learners to speak naturally and confidently through conversation."
+  },
+  {
+    "id": 3,
+    "providerName": "Rahim Uddin",
+    "skillName": "Intro to Web Development",
+    "rating": 4.9,
+    "category": "Technology",
+    "image": "https://i.ibb.co.com/prQxjvfD/3.jpg",
+    "description": "Web developer helping students learn HTML, CSS, and JS from scratch."
+  },
+  {
+    "id": 4,
+    "providerName": "Maya Sen",
+    "skillName": "Yoga for Beginners",
+    "rating": 4.7,
+    "category": "Health & Fitness",
+    "image": "https://i.ibb.co.com/5X2yHB3Y/4.jpg",
+    "description": "Certified yoga instructor guiding beginners through relaxing yoga postures and mindfulness."
+  },
+  {
+    "id": 5,
+    "providerName": "Tom Richardson",
+    "skillName": "Basic Photography",
+    "rating": 4.5,
+    "category": "Photography",
+    "image": "https://i.ibb.co.com/MxP4Zn1k/5.jpg",
+    "description": "Creative photographer teaching lighting, composition, and storytelling through photos."
+  },
+  {
+    "id": 6,
+    "providerName": "Lamia Ahmed",
+    "skillName": "Creative Writing Workshop",
+    "rating": 4.8,
+    "category": "Writing",
+    "image": "https://i.ibb.co.com/gFzmC3CQ/6.jpg",
+    "description": "Experienced writer helping you unlock imagination and storytelling skills."
+  },
+  {
+    "id": 7,
+    "providerName": "David Lee",
+    "skillName": "Graphic Design Basics",
+    "rating": 4.9,
+    "category": "Design",
+    "image": "https://i.ibb.co.com/Wv9010gZ/7.png",
+    "description": "Professional designer teaching modern design principles and tools like Canva & Adobe."
+  },
+  {
+    "id": 8,
+    "providerName": "Shila Karim",
+    "skillName": "Cooking Bangladeshi Cuisine",
+    "rating": 4.6,
+    "category": "Cooking",
+    "image": "https://i.ibb.co.com/mCsBFxP9/8.webp",
+    "description": "Home chef sharing authentic Bangladeshi recipes and cooking techniques."
+  },
+  {
+    "id": 9,
+    "providerName": "Nadim Chowdhury",
+    "skillName": "Basic Digital Marketing",
+    "rating": 4.7,
+    "category": "Marketing",
+    "image": "https://i.ibb.co.com/27mt3197/9-1.jpg",
+    "description": "Digital marketing expert guiding learners in SEO, social media, and branding."
+  },
+  {
+    "id": 10,
+    "providerName": "Samiul Rahman",
+    "skillName": "Basic Video Editing",
+    "rating": 4.8,
+    "category": "Media",
+    "image": "https://i.ibb.co.com/bLJjC4Z/video-editing.jpg",
+    "description": "Video editor teaching beginners how to cut, merge and enhance clips professionally."
+  },
+  {
+    "id": 11,
+    "providerName": "Tania Akter",
+    "skillName": "Mobile App Development",
+    "rating": 4.9,
+    "category": "Technology",
+    "image": "https://i.ibb.co.com/Zc3hvJw/mobile-app.jpg",
+    "description": "App developer teaching how to build real-world React Native mobile applications."
+  },
+  {
+    "id": 12,
+    "providerName": "Imran Hossain",
+    "skillName": "Personal Finance Basics",
+    "rating": 4.9,
+    "category": "Finance",
+    "image": "https://i.ibb.co.com/fdM9Z7y/finance.jpg",
+    "description": "Financial mentor teaching budgeting, saving, and smart investment skills."
+  }
+]

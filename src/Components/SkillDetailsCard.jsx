@@ -13,7 +13,7 @@ const SkillDetailsCard = ({skills}) => {
             <p className='badge bg-accent text-base-100 font-semibold text-lg flex justify-center  items-center px-6 py-4 rounded-full'>{skills.category}</p>
            </div>
 
-            <p className='text-lg font-semibold text-neutral'>{skills.providerName}</p>
+            <p className='text-lg font-semibold text-neutral'>Author: <span className='text-gray-400'>{skills.providerName}</span></p>
             <p className='text-lg font-medium text-neutral'>Email: <span className='text-gray-400'>{skills.providerEmail}</span> </p>
             
                 <p className='text-lg font-semibold text-neutral'>slots Available: <span className='text-primary'>{skills.slotsAvailable}</span></p>

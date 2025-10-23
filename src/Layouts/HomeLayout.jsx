@@ -6,6 +6,7 @@ import HeroSlider from '../Components/HeroSlider';
 
 import PopularSkills from '../Components/PopularSkills';
 import LoadingSpinner from '../Components/LoadingSpinner';
+import TopRatedProviders from '../Components/TopRatedProviders';
 
 const HomeLayout = () => {
     const {state} = useNavigation();
@@ -31,6 +32,9 @@ const HomeLayout = () => {
                 <section>
                   <PopularSkills/>
                     
+                </section>
+                <section>
+                    <TopRatedProviders/>
                 </section>
 
             </main>
