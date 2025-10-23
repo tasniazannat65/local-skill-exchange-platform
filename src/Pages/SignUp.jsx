@@ -1,11 +1,13 @@
-import React, { useContext } from 'react';
+import React, { useContext, useState } from 'react';
 import { Link } from 'react-router';
 import { AuthContext } from '../Provider/AuthContext';
 import { toast } from 'react-toastify';
+import { FaEye, FaEyeSlash } from 'react-icons/fa';
 
 
 const SignUp = () => {
     const {setUser, createUser} = useContext(AuthContext);
+    const [show, setShow] = useState(false);
     
 
     const handleRegister = (e)=>{
@@ -35,7 +37,7 @@ const SignUp = () => {
         })
     }
     return (
-       <div className="hero bg-gradient-to-r from-primary via-accent to-primary min-h-screen py-7 lg:py-0">
+       <div className="hero bg-gradient-to-tl from-orange-300 via-accent to-primary min-h-screen py-7 lg:py-0">
   <div className="hero-content flex-col lg:flex-row gap-5">
     <div className="text-center lg:text-left">
       <h1 className="text-2xl md:text-3xl lg:text-5xl font-bold text-secondary">Join SkillHive Today</h1>
@@ -54,8 +56,12 @@ const SignUp = () => {
           <input type="text" name='photo' className="input text-gray-500 w-full" placeholder="Photo URL" />
           <label className="label text-gray-800 font-medium text-lg">Email</label>
           <input type="email" name='email' className="input text-gray-500 w-full" placeholder="example@gmail.com" />
-          <label className="label text-gray-800 font-medium text-lg">Password</label>
-          <input type="password" name='password' className="input text-gray-500 w-full" placeholder="*******" />
+         <div className='relative'>
+             <label className="label text-gray-800 font-medium text-lg">Password</label>
+
+          <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" />
+          <span onClick={()=>setShow(!show)} className='absolute right-2 top-10 z-50 cursor-pointer'>{show? <FaEye size={18}/> : <FaEyeSlash size={18}/>}</span>
+         </div>
         
           <button className="btn bg-gradient-to-r from-primary to-accent  hover:from-orange-600 hover:to-yellow-500 text-white font-semibold text-lg mt-4 hover:scale-105 transition-transform duration-200">Register</button>
         </fieldset>
