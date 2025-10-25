@@ -70,9 +70,11 @@ const Login = () => {
         <h2 className='font-bold text-lg md:text-xl lg:text-2xl text-center text-primary '>Login Now</h2>
        <form onSubmit={handleLogin}>
          <fieldset className="fieldset">
+          {/* input email field */}
           <label className="label text-gray-800 font-medium text-lg">Email</label>
           <input type="email" name='email' ref={emailRef} className="input text-gray-500 w-full" placeholder="example@gmail.com" autoComplete='off' required/>
          <div className='relative'>
+          {/* input password field */}
                       <label className="label text-gray-800 font-medium text-lg">Password</label>
          
                    <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" autoComplete='new-password' required />

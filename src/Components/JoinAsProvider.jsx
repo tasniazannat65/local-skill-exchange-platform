@@ -2,6 +2,7 @@ import React from 'react';
 import Container from './Container';
 import { motion } from 'framer-motion';
 import shareKnowledgeImg from '../assets/knowledge.svg'
+import { Link } from 'react-router';
 
 const JoinAsProvider = () => {
     return (
@@ -26,7 +27,7 @@ const JoinAsProvider = () => {
                             <li>💰Earn by teaching your skills</li>
                             <li>🌍Connect with learners in your area</li>
                         </ul>
-                        <button className='btn bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:scale-105 transition-transform'>Join a Provider</button>
+                        <Link to='/join-provider' className='btn bg-gradient-to-r from-orange-500 to-yellow-400 text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:scale-105 transition-transform'>Join a Provider</Link>
 
 
 

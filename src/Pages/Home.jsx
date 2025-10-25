@@ -27,6 +27,7 @@ const Home = () => {
                 <section>
                     <JoinAsProvider/>
                 </section>
+              
 
             </main>
            

@@ -14,6 +14,7 @@ import ForgetPassword from "../Pages/ForgetPassword";
 import ProfileLayout from "../Layouts/ProfileLayout";
 import UpdateProfile from "../Pages/UpdateProfile";
 import TopProviderDetails from "../Pages/TopProviderDetails";
+import JoinProviderFrom from "../Pages/JoinProviderFrom";
 
 export const router = createBrowserRouter([
     { 
@@ -95,5 +96,9 @@ export const router = createBrowserRouter([
                 loader: ()=>fetch('/providerData.json').then(res=>res.json()),
                hydrateFallbackElement: <LoadingSpinner/>
                 
+            },
+            {
+                path: '/join-provider',
+                Component: JoinProviderFrom
             }
 ])

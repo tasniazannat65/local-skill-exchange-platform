@@ -90,12 +90,16 @@ const SignUp = () => {
         <h2 className='font-bold text-lg md:text-xl lg:text-2xl text-center text-primary '>Register Now</h2>
        <form onSubmit={handleRegister}>
          <fieldset className="fieldset">
+          {/* input name field */}
           <label className="label text-gray-800 font-medium text-lg">Name</label>
           <input type="text" name='name' className="input text-gray-500 w-full" placeholder="Enter Your Name" required />
+          {/* input photo field */}
           <label className="label text-gray-800 font-medium text-lg">Photo URL</label>
           <input type="text" name='photo' className="input text-gray-500 w-full" placeholder="Photo URL" required/>
+          {/* input email field */}
           <label className="label text-gray-800 font-medium text-lg">Email</label>
           <input type="email" name='email' className="input text-gray-500 w-full" placeholder="example@gmail.com" autoComplete='off' required/>
+          {/* input password field */}
          <div className='relative'>
              <label className="label text-gray-800 font-medium text-lg">Password</label>
 
