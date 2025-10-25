@@ -78,7 +78,9 @@ const SignUp = () => {
     }
     return (
        <div className="hero bg-gradient-to-tl from-orange-300 via-accent to-primary min-h-screen py-7 lg:py-0">
+        <title>SkillHive Exchange Platform || Sign Up </title>
   <div className="hero-content flex-col lg:flex-row gap-5">
+
     <div className="text-center lg:text-left">
       <h1 className="text-2xl md:text-3xl lg:text-5xl font-bold text-secondary">Join SkillHive Today</h1>
       <p className="py-6 text-lg text-gray-700">

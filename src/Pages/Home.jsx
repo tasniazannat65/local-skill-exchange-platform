@@ -8,6 +8,7 @@ import JoinAsProvider from '../Components/JoinAsProvider';
 const Home = () => {
     return (
         <div>
+            <title>SkillHive Exchange Platform || Home</title>
           
             <main>
                 <section>

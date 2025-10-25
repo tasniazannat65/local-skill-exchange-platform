@@ -12,7 +12,7 @@ import { MdOutlineBusinessCenter } from "react-icons/md";
 
 
 const ProviderDetailsCard = ({provider}) => {
-    console.log(provider)
+    
     return (
         <div className='bg-gradient-to-r from-amber-100 via-orange-100 to-yellow-50 py-10'>
            <Container>

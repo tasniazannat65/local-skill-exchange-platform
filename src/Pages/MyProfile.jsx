@@ -14,6 +14,7 @@ const MyProfile = () => {
            <Container>
             
               <div className='text-center'>
+                <title>SkillHive Exchange Platform || My Profile</title>
                 <h1 className='text-3xl font-bold text-secondary'>My Profile</h1>
                 <p className='text-gray-500 mt-2 font-semibold text-lg'>View and update your profile information.</p>
               </div>

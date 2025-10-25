@@ -59,6 +59,7 @@ const Login = () => {
     }
     return (
               <div className="hero bg-gradient-to-tl from-orange-300 via-accent to-primary min-h-screen">
+                <title>SkillHive Exchange Platform || Login</title>
   <div className="hero-content flex-col lg:flex-row gap-5">
     <div className="text-center lg:text-left">
       <h1 className="text-2xl md:text-3xl lg:text-5xl font-bold text-secondary">Welcome Back to SkillHive</h1>

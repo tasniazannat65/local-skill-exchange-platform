@@ -38,6 +38,7 @@ const ForgetPassword = () => {
     }
     return (
       <div>
+        <title>SkillHive Exchange Platform || Forget Password</title>
         <header>
             <nav>
                 <Navbar/>

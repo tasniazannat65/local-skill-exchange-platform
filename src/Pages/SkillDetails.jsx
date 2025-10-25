@@ -17,6 +17,7 @@ const SkillDetails = () => {
    },[id, data])
     return (
         <div>
+            <title>SkillHive Exchange Platform || Skill-Details</title>
             <header>
                 <nav>
                     <Navbar/>

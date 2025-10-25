@@ -28,6 +28,7 @@ const AllSkills = () => {
    
     return (
         <div className='bg-[#f9d97624]'>
+            <title>SkillHive Exchange Platform || All Skills</title>
             <header>
                 <nav>
                     <Navbar/>

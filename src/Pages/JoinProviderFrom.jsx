@@ -13,6 +13,7 @@ const JoinProviderFrom = () => {
     }
     return (
         <div>
+            <title>SkillHive Exchange Platform || Join Provider Form</title>
             <header>
                 <nav>
                     <Navbar/>

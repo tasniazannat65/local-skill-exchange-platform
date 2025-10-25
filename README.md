@@ -1,14 +1,17 @@
 # 🌅SkillHive - Local Skills Exchange Platform
 
  ### 🚀**SkillHive** is a local skill exchange platform where users can discover, learn, and connect with skill providers across various domains such as music, language, technology, photography and more. SkillHive brings everything together in one place.
+ ---
 
 
 ## 💡Project Overview
-#### **Project Name:** SkillHive
+### **Project Name:** SkillHive
 
 #### **Purpose:** SkillHive aims to build a local learning community where people can teach or learn real-world skills from other nearby. Users can log in, explore skills, view top-rated providers, create profile, join as a provider and book learning sessions.
 
-**🌐Live URL:** 
+**🌐Live URL:**
+
+     https://skillhive-exchange-platform.web.app
 
 ## 📦 Key Features
 - **Hero Slider:** Eye catching slider showcasing featured skills with dynamic content.
@@ -51,7 +54,7 @@
 
 - **React 19** - Frontend library for building UI
 
-- **Tailwind CSS** - Styling and responsive design
+- **Tailwind CSS & Daisy UI** - Styling and responsive design
 
 - **State Management** - useState, useEffect
 
@@ -77,6 +80,8 @@
 ## ⚙️Installation & Setup
 
 1. Clone the repository:
+
+       https://github.com/programming-hero-web-course2/b12-a9-firesheild-tasniazannat65.git
 
 
 2. Navigate to the project folder:
