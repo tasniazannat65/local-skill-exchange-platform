@@ -1,16 +1,96 @@
-# React + Vite
+# 🌅SkillHive - Local Skills Exchange Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ ### 🚀**SkillHive** is a local skill exchange platform where users can discover, learn, and connect with skill providers across various domains such as music, language, technology, photography and more. SkillHive brings everything together in one place.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 💡Project Overview
+#### **Project Name:** SkillHive
 
-## React Compiler
+#### **Purpose:** SkillHive aims to build a local learning community where people can teach or learn real-world skills from other nearby. Users can log in, explore skills, view top-rated providers, create profile, join as a provider and book learning sessions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**🌐Live URL:** 
 
-## Expanding the ESLint configuration
+## 📦 Key Features
+- **Hero Slider:** Eye catching slider showcasing featured skills with dynamic content.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Skill Cards:** Detailed cards displaying skills with ratings, provider info, and brief descriptions.
+
+- **Top Rated Providers:** Highlight the best performing local skill providers.
+
+- **Profile Update:** Users can update their name and profile picture.
+
+- **Book Sessions:** Users can book learning sessions with favorite providers.
+
+- **How It Works Section:** Step-by-step guide explaining platform usage.
+ 
+- **User Authentication:** SIgn Up, Login, and Profile Update functionalities via Firebase.
+
+- **Join as a Skill Provider:** Simple form allowing users to register as providers.
+
+- **Provider Info Page:** Detailed provider information (email, address, contact, job experience, etc.).
+
+- **Private Skill Details:** Access to detailed skill pages is restricted to logged-in users.
+
+- **Responsive Design:** 
+
+- **Mobile Friendly**
+
+- **Tablet Optimized**
+
+- **Desktop Ready**
+
+  Beautifully responsive layout that looks great on all devices.
+
+- **Smooth Animation:** Hover effects and card transitions, and slider animations using Framer Motion and Animate.css.
+
+- **Toast Notifications:** Real-time feedback using React Toastify and React Hot Toast.
+
+----
+
+## 🛠️Tech Stack & NPM Package Used
+
+- **React 19** - Frontend library for building UI
+
+- **Tailwind CSS** - Styling and responsive design
+
+- **State Management** - useState, useEffect
+
+- **Animate.css** - CSS animations for elements
+
+- **Framer Motions** - Advanced animations and hover effects
+
+- **Swiper** - Hero slider and carousel functionality
+
+- **React Icons** - Icon library for UI components
+
+- **Firebase** - Authentication and user management
+
+- **React Router** - Client-sde routing
+
+- **React Toastify & React Hot Toast**  - User notifications
+
+- **React Loader Spinner** - Loading spinners for data fetch operations
+
+---
+
+
+## ⚙️Installation & Setup
+
+1. Clone the repository:
+
+
+2. Navigate to the project folder:
+
+          cd SkillHive
+
+3. Install dependencies:
+
+          npm install
+
+4. Start the development server:
+
+          npm run dev
+
+
+
+
