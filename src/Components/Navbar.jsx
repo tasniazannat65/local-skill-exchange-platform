@@ -31,7 +31,7 @@ const Navbar = () => {
       </div>
       <ul
         tabIndex="-1"
-        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-2 shadow">
             <li className=' font-semibold text-secondary'><NavLink to='/'>Home</NavLink></li>
             <li className=' font-semibold text-secondary'><NavLink to='profile'>Profile</NavLink></li>
               <Link to={'/auth/signup'}><button className='btn btn-primary text-primary-content font-semibold text-lg rounded-md w-full'>Sign Up</button></Link>
@@ -40,7 +40,7 @@ const Navbar = () => {
     </div>
     <Link to='/' className='flex  gap-2 items-center'>
       <img src={logo} alt="logo" className='w-6 h-6 lg:w-10 lg:h-10' />
-      <span className="text-xl lg:text-[22px] font-bold bg-linear-to-r from-primary to-[#E0C36A] bg-clip-text text-transparent">SKILLHIVE</span>
+      <span className="text-xl lg:text-2xl font-bold bg-gradient-to-r from-primary to-[#E0C36A] bg-clip-text text-transparent">SKILLHIVE</span>
 
     </Link>
   </div>
@@ -62,7 +62,7 @@ const Navbar = () => {
       user && user?.photoURL ? (<>
       <img src={user?.photoURL} alt={user?.displayName || 'User'} className='w-10 h-10 rounded-full border-2 border-secondary object cover cursor-pointer' />
       <div className='absolute left-1/2 -translate-x-1/2 bottom-[-35px] bg-primary text-white text-sm px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap'>{user?.displayName || 'Unknown User'}</div>
-      </>) : <FaCircleUser size={40} />
+      </>) : <FaCircleUser className='w-7 h-7 md:w-8 md:h-8 lg:w-9 lg:h-9' />
     }
     
   </div>
@@ -70,10 +70,10 @@ const Navbar = () => {
   <div className="space-x-2 md:space-x-3 lg:space-x-5 flex flex-row items-center">
     
     {
-      user ? <button onClick={handleSignOut} className='btn border-2 text-primary font-semibold text-[16px] lg:text-lg rounded-md border-secondary bg-base-100'>Log Out</button> : <Link to={'/auth/login'}><button className='btn border-2 text-primary font-semibold text-lg rounded-md border-secondary bg-base-100'>Login</button></Link>
+      user ? <button onClick={handleSignOut} className='btn border-2 text-primary font-semibold text-sm md:text-base lg:text-lg rounded-md border-secondary bg-base-100'>Log Out</button> : <Link to={'/auth/login'}><button className='btn border-2 text-primary font-semibold text-lg rounded-md border-secondary bg-base-100'>Login</button></Link>
 
     }
-    <Link to={'/auth/signup'}><button className='btn btn-primary text-primary-content font-semibold text-[16px]  lg:text-lg rounded-md hidden md:block lg:block'>Sign Up</button></Link>
+    <Link to={'/auth/signup'}><button className='btn btn-primary text-primary-content font-semibold text-sm md:text-base lg:text-lg rounded-md hidden md:block lg:block'>Sign Up</button></Link>
   </div>
   </div>
  </Container>

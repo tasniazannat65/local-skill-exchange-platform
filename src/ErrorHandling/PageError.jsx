@@ -11,7 +11,7 @@ const PageError = () => {
                 <Navbar/>
             </nav>
             <main>
-                 <div className='min-h-screen flex flex-col items-center justify-center bg-linear-to-r from-purple-100 to-pink-100 text-center px-4'>
+                 <div className='min-h-screen flex flex-col items-center justify-center bg-gradient-to-r from-purple-100 to-pink-100 text-center px-4'>
             <h1 className=' text-5xl lg:text-9xl font-extrabold mb-5 animate-bounce'>🚀 404 🚀</h1>
             <h2 className='text-3xl lg:text-5xl font-bold mb-4 text-gray-800'>Oops! Page Not Found</h2>
             <p className='text-gray-600 mb-8 text-lg lg:text-xl '>It seems you’ve reached a dead end but don’t worry, you can head back to the home page and continue exploring.</p>

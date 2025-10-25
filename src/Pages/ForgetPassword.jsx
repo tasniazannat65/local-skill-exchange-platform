@@ -47,7 +47,7 @@ const ForgetPassword = () => {
                            <div className="hero bg-base-200 min-h-screen">
           <div className="hero-content flex-col lg:flex-row gap-5">
             
-            <div className="card bg-linear-to-r  from-purple-600 to-pink-300  w-[500px] max-w-sm shrink-0 shadow-lg hover:shadow-2xl">
+            <div className="card bg-gradient-to-r  from-purple-600 to-pink-300  w-[500px] max-w-sm shrink-0 shadow-lg hover:shadow-2xl">
               <div className="card-body">
                 <h2 className='font-bold text-lg md:text-xl lg:text-2xl text-center text-white '>Forget Password</h2>
                <form onSubmit={handleForgetPassword}>
@@ -55,7 +55,7 @@ const ForgetPassword = () => {
                   <label className="label text-white font-semibold text-lg">Email</label>
                   <input type="email" name='email' ref={emailRef} className="input text-gray-500 w-full" placeholder="example@gmail.com" required/>
                  
-                  <button type='submit' className="btn bg-linear-to-r from-indigo-500 to-purple-400 hover:from-indigo-700  hover:to-purple-500 text-white font-semibold text-lg mt-4 hover:scale-105 transition-transform duration-200">Reset Password</button>
+                  <button type='submit' className="btn bg-gradient-to-r from-indigo-500 to-purple-400 hover:from-indigo-700  hover:to-purple-500 text-white font-semibold text-lg mt-4 hover:scale-105 transition-transform duration-200">Reset Password</button>
                  
       
                 </fieldset>

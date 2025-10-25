@@ -10,7 +10,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@react-spring/web": "^10.0.3",
     "@tailwindcss/vite": "^4.1.15",
     "animate.css": "^4.1.1",
     "firebase": "^12.4.0",

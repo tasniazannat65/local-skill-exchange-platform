@@ -6,7 +6,7 @@ const SkillDetailsCard = ({skills}) => {
     
     return (
        <div className='flex flex-col lg:flex-row justify-between items-center gap-5'>
-         <div className=' flex-1 bg-base-100 rounded-2xl shadow-lg p-8 space-y-3 lg:space-y-5 hover:shadow-2xl transition-shadow duration-300'>
+         <div className=' flex-1 bg-base-100 rounded-2xl shadow-lg p-8 space-y-3 lg:space-y-5 hover:shadow-2xl transition-shadow duration-300 animate__animated animate__slideInDown'>
             <img className='w-full h-full object-contain rounded-xl md-6' src={skills.image} alt={skills.skillName} />
            <div className='flex justify-between items-center gap-2 lg:gap-0'>
              <h2 className='text-[16px] md:text-lg lg:text-xl font-semibold text-secondary'>{skills.skillName}</h2>

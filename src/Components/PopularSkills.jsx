@@ -16,7 +16,7 @@ const PopularSkills = () => {
                 <Skills/>
             </Suspense>
               <div className='text-center pb-10'>
-                    <Link to='/skills' className='btn rounded-full text-lg bg-base-100 border-2 text-primary font-medium py-3 px-6  border-primary'>View All Skills <FaArrowRight /></Link>
+                    <Link to='/skills' className='btn rounded-full text-lg bg-base-100 border-2 text-primary font-medium py-3 px-6  border-primary hover:scale-105 transition-transform duration-200'>View All Skills <FaArrowRight /></Link>
 
         </div>
           </Container>

@@ -36,7 +36,9 @@ const SignUp = () => {
             })
             .then(()=>{
                   setUser({...result.user, displayName:name, photoURL: photo});
+                
                   setLoading(false)
+                    e.target.reset();
             toast.success('Account created successfully! Let’s start your learning journey 🚀')
             navigate('/')
 
@@ -93,11 +95,11 @@ const SignUp = () => {
           <label className="label text-gray-800 font-medium text-lg">Photo URL</label>
           <input type="text" name='photo' className="input text-gray-500 w-full" placeholder="Photo URL" required/>
           <label className="label text-gray-800 font-medium text-lg">Email</label>
-          <input type="email" name='email' className="input text-gray-500 w-full" placeholder="example@gmail.com" required/>
+          <input type="email" name='email' className="input text-gray-500 w-full" placeholder="example@gmail.com" autoComplete='off' required/>
          <div className='relative'>
              <label className="label text-gray-800 font-medium text-lg">Password</label>
 
-          <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" required/>
+          <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" autoComplete='new-password' required/>
           <span onClick={()=>setShow(!show)} className='absolute right-2 top-10 z-50 cursor-pointer'>{show? <FaEye size={18}/> : <FaEyeSlash size={18}/>}</span>
          </div>
         

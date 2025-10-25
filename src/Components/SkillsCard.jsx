@@ -5,7 +5,7 @@ import { Link } from 'react-router';
 const SkillsCard = ({skill}) => {
    
     return (
-        <div className='bg-base-100 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl hover:scale-105 transition-shadow duration-300'>
+        <div className='bg-base-100 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl animate__animated animate__fadeInUp animate__slow    hover:scale-105 transition-transform duration-300'>
             <img className='w-full h-48 object-cover' src={skill.image} alt={skill.skillName} />
             <div className='p-4'>
                 <h3 className='text-xl text-secondary font-semibold mb-2'>{skill.skillName}</h3>

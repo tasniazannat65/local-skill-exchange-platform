@@ -13,6 +13,7 @@ import LoadingSpinner from "../Components/LoadingSpinner";
 import ForgetPassword from "../Pages/ForgetPassword";
 import ProfileLayout from "../Layouts/ProfileLayout";
 import UpdateProfile from "../Pages/UpdateProfile";
+import TopProviderDetails from "../Pages/TopProviderDetails";
 
 export const router = createBrowserRouter([
     { 
@@ -72,6 +73,7 @@ export const router = createBrowserRouter([
       {
                 path: '/profileLayout',
                 Component: ProfileLayout,
+                errorElement: <PageError/>,
                 children: [
                     {
                         path: '/profileLayout/profile',
@@ -87,4 +89,11 @@ export const router = createBrowserRouter([
                 ]
 
             },
+            {
+                path: '/provider-details/:id',
+                Component: TopProviderDetails,
+                loader: ()=>fetch('/providerData.json').then(res=>res.json()),
+               hydrateFallbackElement: <LoadingSpinner/>
+                
+            }
 ])

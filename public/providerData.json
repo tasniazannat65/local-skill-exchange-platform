@@ -5,8 +5,13 @@
     "skillName": "Beginner Guitar Lessons",
     "rating": 4.8,
     "category": "Music",
-    "image": "https://i.ibb.co.com/gbZMWhW5/1.jpg",
-    "description": "Professional guitarist helping beginners master chords, rhythm, and songs with confidence."
+    "image": "https://i.ibb.co.com/h1ZWg6kL/p1-1.jpg",
+    "description": "Professional guitarist helping beginners master chords, rhythm, and songs with confidence.",
+    "email": "alexmartin.music@gmail.com",
+    "phone": "+8801711223344",
+    "address": "Banani, Dhaka, Bangladesh",
+    "experience": "5 years",
+    "previousWorkplace": "Dhaka Music Academy"
   },
   {
     "id": 2,
@@ -14,8 +19,13 @@
     "skillName": "Spoken English Practice",
     "rating": 4.6,
     "category": "Language",
-    "image": "https://i.ibb.co.com/mCfJwPGv/2.jpg",
-    "description": "Fluent English coach guiding learners to speak naturally and confidently through conversation."
+    "image": "https://i.ibb.co.com/zh1Hc0d9/p2-1.png",
+    "description": "Fluent English coach guiding learners to speak naturally and confidently through conversation.",
+    "email": "saraenglishcoach@gmail.com",
+    "phone": "+8801765432190",
+    "address": "Dhanmondi, Dhaka, Bangladesh",
+    "experience": "4 years",
+    "previousWorkplace": "British Council Bangladesh"
   },
   {
     "id": 3,
@@ -23,8 +33,13 @@
     "skillName": "Intro to Web Development",
     "rating": 4.9,
     "category": "Technology",
-    "image": "https://i.ibb.co.com/prQxjvfD/3.jpg",
-    "description": "Web developer helping students learn HTML, CSS, and JS from scratch."
+    "image": "https://i.ibb.co.com/MyVHRGrf/p3-1.jpg",
+    "description": "Web developer helping students learn HTML, CSS, and JS from scratch.",
+    "email": "rahim.webdev@gmail.com",
+    "phone": "+8801788990011",
+    "address": "Chittagong, Bangladesh",
+    "experience": "6 years",
+    "previousWorkplace": "Creative IT Institute"
   },
   {
     "id": 4,
@@ -32,8 +47,13 @@
     "skillName": "Yoga for Beginners",
     "rating": 4.7,
     "category": "Health & Fitness",
-    "image": "https://i.ibb.co.com/5X2yHB3Y/4.jpg",
-    "description": "Certified yoga instructor guiding beginners through relaxing yoga postures and mindfulness."
+    "image": "https://i.ibb.co.com/yBb6pk1r/p4-1.jpg",
+    "description": "Certified yoga instructor guiding beginners through relaxing yoga postures and mindfulness.",
+    "email": "maya.yoga@gmail.com",
+    "phone": "+8801911994433",
+    "address": "Gulshan, Dhaka, Bangladesh",
+    "experience": "7 years",
+    "previousWorkplace": "Lotus Wellness Center"
   },
   {
     "id": 5,
@@ -41,8 +61,13 @@
     "skillName": "Basic Photography",
     "rating": 4.5,
     "category": "Photography",
-    "image": "https://i.ibb.co.com/MxP4Zn1k/5.jpg",
-    "description": "Creative photographer teaching lighting, composition, and storytelling through photos."
+    "image": "https://i.ibb.co.com/tM3Pdxfk/p5-1.jpg",
+    "description": "Creative photographer teaching lighting, composition, and storytelling through photos.",
+    "email": "tomphoto.bd@gmail.com",
+    "phone": "+8801723345678",
+    "address": "Uttara, Dhaka, Bangladesh",
+    "experience": "8 years",
+    "previousWorkplace": "Frame Studio"
   },
   {
     "id": 6,
@@ -50,8 +75,13 @@
     "skillName": "Creative Writing Workshop",
     "rating": 4.8,
     "category": "Writing",
-    "image": "https://i.ibb.co.com/gFzmC3CQ/6.jpg",
-    "description": "Experienced writer helping you unlock imagination and storytelling skills."
+    "image": "https://i.ibb.co.com/k2cfKz1q/p6-1.jpg",
+    "description": "Experienced writer helping you unlock imagination and storytelling skills.",
+    "email": "lamiawrites@gmail.com",
+    "phone": "+8801799552233",
+    "address": "Mohammadpur, Dhaka, Bangladesh",
+    "experience": "5 years",
+    "previousWorkplace": "Daily Star Literature Club"
   },
   {
     "id": 7,
@@ -59,8 +89,13 @@
     "skillName": "Graphic Design Basics",
     "rating": 4.9,
     "category": "Design",
-    "image": "https://i.ibb.co.com/Wv9010gZ/7.png",
-    "description": "Professional designer teaching modern design principles and tools like Canva & Adobe."
+    "image": "https://i.ibb.co.com/Xr51rbrM/p7-1.jpg",
+    "description": "Professional designer teaching modern design principles and tools like Canva & Adobe.",
+    "email": "david.designlab@gmail.com",
+    "phone": "+8801900778899",
+    "address": "Mirpur, Dhaka, Bangladesh",
+    "experience": "6 years",
+    "previousWorkplace": "Pathao Design Studio"
   },
   {
     "id": 8,
@@ -68,8 +103,13 @@
     "skillName": "Cooking Bangladeshi Cuisine",
     "rating": 4.6,
     "category": "Cooking",
-    "image": "https://i.ibb.co.com/mCsBFxP9/8.webp",
-    "description": "Home chef sharing authentic Bangladeshi recipes and cooking techniques."
+    "image": "https://i.ibb.co.com/W4GYGxRs/p8-1.jpg",
+    "description": "Home chef sharing authentic Bangladeshi recipes and cooking techniques.",
+    "email": "shilacooks@gmail.com",
+    "phone": "+8801556778899",
+    "address": "Rampura, Dhaka, Bangladesh",
+    "experience": "10 years",
+    "previousWorkplace": "Taste of Bengal Restaurant"
   },
   {
     "id": 9,
@@ -77,8 +117,13 @@
     "skillName": "Basic Digital Marketing",
     "rating": 4.7,
     "category": "Marketing",
-    "image": "https://i.ibb.co.com/27mt3197/9-1.jpg",
-    "description": "Digital marketing expert guiding learners in SEO, social media, and branding."
+    "image": "https://i.ibb.co.com/kgPRB8LC/p91.webp",
+    "description": "Digital marketing expert guiding learners in SEO, social media, and branding.",
+    "email": "nadim.marketingpro@gmail.com",
+    "phone": "+8801888223344",
+    "address": "Sylhet, Bangladesh",
+    "experience": "6 years",
+    "previousWorkplace": "GEEKY Social"
   },
   {
     "id": 10,
@@ -86,8 +131,13 @@
     "skillName": "Basic Video Editing",
     "rating": 4.8,
     "category": "Media",
-    "image": "https://i.ibb.co.com/bLJjC4Z/video-editing.jpg",
-    "description": "Video editor teaching beginners how to cut, merge and enhance clips professionally."
+    "image": "https://i.ibb.co.com/jZQxTkgd/p11.webp",
+    "description": "Video editor teaching beginners how to cut, merge and enhance clips professionally.",
+    "email": "samiul.edits@gmail.com",
+    "phone": "+8801999887766",
+    "address": "Barishal, Bangladesh",
+    "experience": "4 years",
+    "previousWorkplace": "BD Motion Studio"
   },
   {
     "id": 11,
@@ -95,8 +145,13 @@
     "skillName": "Mobile App Development",
     "rating": 4.9,
     "category": "Technology",
-    "image": "https://i.ibb.co.com/Zc3hvJw/mobile-app.jpg",
-    "description": "App developer teaching how to build real-world React Native mobile applications."
+    "image": "https://i.ibb.co.com/2YfRcRxz/p13-1.webp",
+    "description": "App developer teaching how to build real-world React Native mobile applications.",
+    "email": "tania.dev@gmail.com",
+    "phone": "+8801888005544",
+    "address": "Rajshahi, Bangladesh",
+    "experience": "5 years",
+    "previousWorkplace": "Tech For BD"
   },
   {
     "id": 12,
@@ -104,7 +159,12 @@
     "skillName": "Personal Finance Basics",
     "rating": 4.9,
     "category": "Finance",
-    "image": "https://i.ibb.co.com/fdM9Z7y/finance.jpg",
-    "description": "Financial mentor teaching budgeting, saving, and smart investment skills."
+    "image": "https://i.ibb.co.com/F44GkKV5/p14-1.jpg",
+    "description": "Financial mentor teaching budgeting, saving, and smart investment skills.",
+    "email": "imran.financepro@gmail.com",
+    "phone": "+8801711556677",
+    "address": "Khulna, Bangladesh",
+    "experience": "8 years",
+    "previousWorkplace": "Standard Chartered Bank"
   }
 ]

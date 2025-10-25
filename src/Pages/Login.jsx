@@ -71,11 +71,11 @@ const Login = () => {
        <form onSubmit={handleLogin}>
          <fieldset className="fieldset">
           <label className="label text-gray-800 font-medium text-lg">Email</label>
-          <input type="email" name='email' ref={emailRef} className="input text-gray-500 w-full" placeholder="example@gmail.com" required/>
+          <input type="email" name='email' ref={emailRef} className="input text-gray-500 w-full" placeholder="example@gmail.com" autoComplete='off' required/>
          <div className='relative'>
                       <label className="label text-gray-800 font-medium text-lg">Password</label>
          
-                   <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" required />
+                   <input type={show ? 'text' : 'password'} name='password' className="input text-gray-500 w-full" placeholder="*******" autoComplete='new-password' required />
                    <span onClick={()=>setShow(!show)} className='absolute right-2 top-10 z-50 cursor-pointer'>{show? <FaEye size={18}/> : <FaEyeSlash size={18}/>}</span>
                   </div>
           <div onClick={handlePassword}><a className="link link-hover text-gray-800 font-medium text-lg">Forgot password?</a></div>
